@@ -14,8 +14,8 @@ function prestartPrecedesCreate(mainSrc: string): boolean {
   return prestart !== -1 && create !== -1 && prestart < create;
 }
 
-describe('built-in database prestart order in main.ts', () => {
-  const mainSrc = fs.readFileSync(path.join(__dirname, '..', '..', 'main.ts'), 'utf8');
+describe('built-in database prestart order in bootstrap.ts', () => {
+  const mainSrc = fs.readFileSync(path.join(__dirname, '..', '..', 'bootstrap.ts'), 'utf8');
 
   it('awaits prestartBuiltinDatabase before NestFactory.create', () => {
     expect(prestartPrecedesCreate(mainSrc)).toBe(true);

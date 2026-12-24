@@ -259,6 +259,6 @@ describe('shutdown time budget', () => {
   });
 
   it('destroys open sockets at the HTTP close, which the table counts as 0 s', () => {
-    expect(readFileSync(join(root, 'src/main.ts'), 'utf8')).toMatch(/^\s+forceCloseConnections: true,/m);
+    expect(readFileSync(join(root, 'src/bootstrap.ts'), 'utf8')).toMatch(/^\s+forceCloseConnections: true,/m);
   });
 });

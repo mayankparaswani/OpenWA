@@ -1035,9 +1035,10 @@ describe('LoggerService', () => {
   });
 
   // Without the option Nest keeps its ConsoleLogger, which ignores LOG_LEVEL and LOG_FORMAT.
-  it('is installed as the framework logger by main.ts', () => {
-    const mainSrc = readFileSync(join(__dirname, '..', '..', 'main.ts'), 'utf8');
-    expect(mainSrc).toMatch(/await NestFactory\.create\(AppModule, \{[^}]*\blogger: createLogger\('Nest'\)/);
+  it('is installed as the framework logger by bootstrap.ts', () => {
+    const bootstrapSrc = readFileSync(join(__dirname, '..', '..', 'bootstrap.ts'), 'utf8');
+    expect(bootstrapSrc).toMatch(/logger:\s*createLogger\(['"]Nest['"]\)/);
+    expect(bootstrapSrc).toMatch(/await NestFactory\.create\(AppModule,/);
   });
 
   describe('createLogger', () => {

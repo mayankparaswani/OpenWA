@@ -4,6 +4,7 @@
   "description": "Open Source WhatsApp API Gateway - Free, Self-Hosted HTTP API for WhatsApp",
   "author": "Yudhi Armyndharis & OpenWA Contributors",
   "private": true,
+  "main": "dist/main.js",
   "license": "MIT",
   "engines": {
     "node": ">=22.19"

@@ -17,8 +17,8 @@ jest.mock('./modules/docker/docker.service', () => ({
 }));
 
 import { NestFactory } from '@nestjs/core';
+import { bootstrap } from './bootstrap';
 import { LoggerService } from './common/services/logger.service';
-import { bootstrap } from './main';
 
 describe('resolveMediaRetentionBootWarning', () => {
   it('warns on unbounded inline DB storage when retention is 0 and media downloads are enabled', () => {

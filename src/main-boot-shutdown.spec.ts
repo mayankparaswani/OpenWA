@@ -1,4 +1,4 @@
-import { wireBootstrapShutdown } from './main';
+import { wireBootstrapShutdown } from './bootstrap';
 
 describe('main mid-boot SIGTERM shutdown coordinator', () => {
   it('awaits in-flight app.listen (initPromise) before calling app.close() once', async () => {
