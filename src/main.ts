@@ -39,7 +39,7 @@ earlyServer.once('listening', () => {
 const port = process.env.PORT || 2785;
 // Unset or empty keeps the Node default, every interface.
 if (process.env.BIND_HOST) {
-  earlyServer.listen(port, process.env.BIND_HOST);
+  earlyServer.listen(Number(port), process.env.BIND_HOST);
 } else {
   earlyServer.listen(port);
 }
